@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 10px;
+  text-align: center;
+  background-color: #fafafa;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+#busList {
+  text-align: left;
+}
+
+.station {
+  background: #e3f2fd;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+.station h2 {
+  margin-top: 0;
+  font-size: 1.2em;
+  color: #1e88e5;
+}
+
+.busItem {
+  padding-left: 10px;
+  line-height: 1.4;
+}
